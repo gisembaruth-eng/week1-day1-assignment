@@ -19,3 +19,10 @@ header {
     padding: 60px;
     background-color: lightgray;
 }
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
