@@ -2,3 +2,20 @@ body {
     margin: 0;
     font-family: Arial, sans-serif;
 }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px;
+    background-color: lightgray;
+}
